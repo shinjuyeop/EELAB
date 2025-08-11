@@ -1,0 +1,1 @@
+int myprintf(const char *format, ...);

@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "UART.C": "cpp",
+        "swserial.h": "c"
+    },
+    "C_Cpp.errorSquiggles": "disabled"
+}
